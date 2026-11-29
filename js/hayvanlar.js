@@ -40,16 +40,30 @@ function kartOlustur(hayvan) {
   const kart = document.createElement("article");
   kart.className = "kart";
 
+  const detayAdresi = "hayvan.html?id=" + hayvan.id;
+
+  const fotoLinki = document.createElement("a");
+  fotoLinki.href = detayAdresi;
+  fotoLinki.className = "kart-foto-linki";
+
   const foto = document.createElement("img");
   foto.src = hayvan.foto;
   foto.alt = hayvan.alt;
   foto.loading = "lazy";
 
+  fotoLinki.appendChild(foto);
+
   const icerik = document.createElement("div");
   icerik.className = "kart-icerik";
 
+  const adLinki = document.createElement("a");
+  adLinki.href = detayAdresi;
+  adLinki.className = "kart-baslik-linki";
+
   const ad = document.createElement("h2");
   ad.textContent = hayvan.ad;
+
+  adLinki.appendChild(ad);
 
   const bilgi = document.createElement("p");
   bilgi.className = "kart-bilgi";
@@ -95,8 +109,8 @@ function kartOlustur(hayvan) {
   sahiplenLinki.textContent = "Sahiplen";
 
   butonlar.append(favoriButonu, sahiplenLinki);
-  icerik.append(ad, bilgi, etiketler, aciklama, butonlar);
-  kart.append(foto, icerik);
+  icerik.append(adLinki, bilgi, etiketler, aciklama, butonlar);
+  kart.append(fotoLinki, icerik);
 
   return kart;
 }
@@ -201,5 +215,5 @@ favoriFiltreButonu.addEventListener("click", function () {
   filtrele();
 });
 
-hayvanlariGetir(); 
+hayvanlariGetir();
 sayaciGuncelle();

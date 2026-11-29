@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Patili Yuva'daki bir dostun bütün bilgileri.">
+  <title>Patili Yuva | Dost bilgileri</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/main.js" defer></script>
+  <script src="js/hayvan.js" defer></script>
+</head>
+<body>
+  <header class="site-baslik">
+    <a href="index.html" class="logo"><span aria-hidden="true">🐾</span> Patili Yuva</a>
+
+    <button class="menu-butonu" id="menuButonu" type="button"
+            aria-label="Menüyü aç" aria-expanded="false" aria-controls="anaMenu">☰</button>
+
+    <nav class="ana-menu" id="anaMenu" aria-label="Ana menü">
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hayvanlar.html" aria-current="page">Sahiplen</a></li>
+        <li><a href="basvuru.html">Başvuru</a></li>
+      </ul>
+    </nav>
+
+    <button class="tema-butonu" id="temaButonu" type="button" aria-label="Karanlık modu aç veya kapat">🌙</button>
+  </header>
+
+  <main>
+    <a href="hayvanlar.html" class="geri-linki">Tüm dostlara dön</a>
+
+    <div class="durum-mesaji" id="durumMesaji" role="status"></div>
+
+    <article class="detay" id="hayvanDetay"></article>
+  </main>
+
+  <footer class="site-alt">
+    <p>&copy; 2026 Patili Yuva · Azra Yılmaz</p>
+    <p>Bu site CEN303 Web Mobil Programlama dersi için hazırlanmış bir projedir; hayvanlar ve başvurular örnektir.</p>
+  </footer>
+</body>
+</html>
