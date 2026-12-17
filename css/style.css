@@ -62,7 +62,6 @@ body {
   line-height: 1.6;
   color: var(--murekkep);
   background-color: var(--zemin);
-
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
@@ -119,7 +118,6 @@ main {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.5rem;
-
   padding: 0.75rem max(1rem, calc((100% - var(--icerik-genislik)) / 2));
   background-color: var(--yuzey);
   border-bottom: 1px solid var(--cizgi);
@@ -136,7 +134,7 @@ main {
 
 .tema-butonu { order: 1; }
 .menu-butonu { order: 2; }
-.ana-menu    { order: 3; }
+.ana-menu { order: 3; }
 
 .menu-butonu,
 .tema-butonu {
@@ -168,7 +166,7 @@ main {
 
 @keyframes menu-ac {
   from { opacity: 0; transform: translateY(-8px); }
-  to   { opacity: 1; transform: translateY(0); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .ana-menu ul {
@@ -278,7 +276,6 @@ main {
   object-fit: cover;
   border-radius: 999px 999px 28px 28px;
   background-color: var(--yaprak-acik);
-
   box-shadow: 14px 14px 0 var(--tasma);
 }
 
@@ -374,7 +371,6 @@ main {
     position: absolute;
     top: 23px;
     left: 24px;
-
     right: calc((100% - 3.5rem) / 3 - 24px);
     border-top: 3px dotted var(--tasma);
   }
@@ -503,7 +499,7 @@ textarea:focus {
 
 @keyframes zipla {
   from { transform: translateY(0); }
-  to   { transform: translateY(-10px); }
+  to { transform: translateY(-10px); }
 }
 
 .durum-mesaji.hata {
@@ -629,8 +625,8 @@ textarea:focus {
 }
 
 @keyframes pit {
-  0%   { transform: scale(1); }
-  40%  { transform: scale(1.25); }
+  0% { transform: scale(1); }
+  40% { transform: scale(1.25); }
   100% { transform: scale(1); }
 }
 
@@ -650,11 +646,11 @@ textarea:focus {
 
 @media (min-width: 1024px) {
   .filtreler {
-    grid-template-columns: 2fr 1fr 1fr 1fr auto;
+    grid-template-columns: repeat(4, 1fr) auto;
   }
 
   .filtre-alani:first-child {
-    grid-column: auto;
+    grid-column: 1 / -1;
   }
 
   .kart-listesi {
@@ -793,7 +789,7 @@ textarea.hatali {
 
 @keyframes belir {
   from { opacity: 0; transform: scale(0.96); }
-  to   { opacity: 1; transform: scale(1); }
+  to { opacity: 1; transform: scale(1); }
 }
 
 .bilgi-kutusu {

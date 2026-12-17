@@ -1,3 +1,4 @@
+
 const hayvanListesi = document.getElementById("hayvanListesi");
 const durumMesaji = document.getElementById("durumMesaji");
 const sonucBilgisi = document.getElementById("sonucBilgisi");
@@ -5,6 +6,7 @@ const aramaKutusu = document.getElementById("aramaKutusu");
 const turFiltresi = document.getElementById("turFiltresi");
 const yasFiltresi = document.getElementById("yasFiltresi");
 const sehirFiltresi = document.getElementById("sehirFiltresi");
+const siralama = document.getElementById("siralama");
 const favoriFiltreButonu = document.getElementById("favoriFiltreButonu");
 
 let tumHayvanlar = [];
@@ -26,7 +28,7 @@ async function hayvanlariGetir() {
 
     durumMesaji.textContent = "";
     durumMesaji.classList.remove("yukleniyor");
-    listeyiGoster(tumHayvanlar);
+    filtrele();
 
   } catch (hata) {
     console.error(hata);
@@ -200,6 +202,22 @@ function filtrele() {
     return aramaUyuyor && turUyuyor && yasUyuyor && sehirUyuyor && favoriUyuyor;
   });
 
+  const secilenSiralama = siralama.value;
+
+  if (secilenSiralama === "isim") {
+    sonuc.sort(function (a, b) {
+      return a.ad.localeCompare(b.ad, "tr");
+    });
+  } else if (secilenSiralama === "genc") {
+    sonuc.sort(function (a, b) {
+      return a.yas - b.yas;
+    });
+  } else if (secilenSiralama === "yasli") {
+    sonuc.sort(function (a, b) {
+      return b.yas - a.yas;
+    });
+  }
+
   listeyiGoster(sonuc);
 }
 
@@ -207,6 +225,7 @@ aramaKutusu.addEventListener("input", filtrele);
 turFiltresi.addEventListener("change", filtrele);
 yasFiltresi.addEventListener("change", filtrele);
 sehirFiltresi.addEventListener("change", filtrele);
+siralama.addEventListener("change", filtrele);
 
 favoriFiltreButonu.addEventListener("click", function () {
   sadeceFavoriler = !sadeceFavoriler;
