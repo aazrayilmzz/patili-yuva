@@ -186,7 +186,7 @@ Bu projede yapay zekâ aracı olarak **Claude** (Anthropic) kullandım. Ödev ku
 **Benim yaptıklarım**
 
 - Konuyu ve site adını seçtim, sitenin hangi sayfalardan oluşacağına karar verdim.
-- Proje klasörünü VS Code'da kurdum, kodları adım adım dosyalarıma ekledim ve her adımı Live Server'da test ettim.
+- Proje klasörünü VS Code'da kurdum. İlk aşamada Claude'un hazırlayıp açıkladığı kodları okuyarak kendi dosyalarıma adım adım kendim yazıp ekledim ve her adımı Live Server'da test ettim.
 - GitHub deposunu GitHub Desktop ile oluşturdum, commit'leri attım, siteyi GitHub Pages'te yayına aldım.
 - Pexels fotoğraflarını indirdim, kendi kedim Fida'yı siteye ekledim.
 - Testte fark ettiğim sorunları düzelttim ya da düzelttirdim (ör. detay sayfasında kayan fotoğrafları `aspect-ratio: 1 / 1` ile düzeltmek; ilk testlerde fark edilen Türkçe "ı/i" ve fotoğraf kırpma sorunlarını gidermek).
@@ -196,7 +196,7 @@ Bu projede yapay zekâ aracı olarak **Claude** (Anthropic) kullandım. Ödev ku
 **Claude'un yaptıkları**
 
 - Proje planını ve tasarımı (renkler, yazı tipleri, sayfa düzeni) önerdi.
-- Projenin ilk aşamasındaki temel HTML, CSS ve JavaScript kodlarını ve sitedeki metinleri adım adım yazdı, her parçanın ne işe yaradığını açıkladı. Kodu anlamak için çalışma PDF'i hazırladı.
+- Projenin ilk aşamasındaki temel HTML, CSS ve JavaScript kodları ile sitedeki metinleri hazırlayıp her parçanın ne işe yaradığını açıklayarak anlattı; bu kodları dosyalarıma kendim yazarak ekledim. Kodu anlamak için çalışma PDF'i hazırladı.
 - Fotoğraf sitesi önerdi, fotoğrafları siteye uygun boyuta küçültüp kırptı.
 - Sonradan benim yazdığım detay sayfasında yanlışlıkla `hayvanlar.html`'e yazdığım içeriği `hayvan.html`'e taşıdı ve iki küçük düzeltme yaptı (gereksiz `stopPropagation` satırını kaldırdı, 768px kırılma noktasını 640px yaptı). Kayan detay fotoğraflarının sebebini buldu.
 - Sıralama için `hayvanlar.html`'deki "Sırala" kutusunun HTML'ini (78–86. satırlar) verdi; filtrelerin geniş ekranda iki satıra geçmesini (`css/style.css` 649 ve 653. satırlar) ve sayfa açılırken `filtrele()` çağrılmasını (`js/hayvanlar.js` 31. satır) önerdi.
