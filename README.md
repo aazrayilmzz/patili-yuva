@@ -188,17 +188,16 @@ Bu projede yapay zekâ aracı olarak **Claude** (Anthropic) kullandım. Ödev ku
 - Konuyu ve site adını seçtim, sitenin hangi sayfalardan oluşacağına karar verdim.
 - Proje klasörünü VS Code'da kurdum, kodları adım adım dosyalarıma ekledim ve her adımı Live Server'da test ettim.
 - GitHub deposunu GitHub Desktop ile oluşturdum, commit'leri attım, siteyi GitHub Pages'te yayına aldım.
-- Testte fark ettiğim sorunları düzelttim. Örneğin aramadaki Türkçe "ı/i" sorununu, kartta yüzü kesilen fotoğrafı ve detay sayfasında kayan fotoğrafları.
 - Pexels fotoğraflarını indirdim, kendi kedim Fida'yı siteye ekledim.
-- HTML, CSS ve JavaScript kodlarını Claude'un bana konuyu açıklamasının ardından kendim yazdım. Yazdıktan sonra Claude ile kontrol edip düzenledik.
-- Favori sayacı, form taslağı ve sıralamada Claude yalnızca mantığı ve ipuçlarını anlattı, yazdığım kodu kontrol etti.
+- Testte fark ettiğim sorunları düzelttim ya da düzelttirdim (ör. detay sayfasında kayan fotoğrafları `aspect-ratio: 1 / 1` ile düzeltmek; ilk testlerde fark edilen Türkçe "ı/i" ve fotoğraf kırpma sorunlarını gidermek).
+- Konuyu öğrendikten sonraki ek özellikleri kendim yazdım: favori sayacı (`sayaciGuncelle`), form taslağı (`taslagiKaydet`, `taslagiYukle`), hayvan detay sayfası ve sıralama entegrasyonu. Bu kısımlarda Claude önce mantığı ve ipuçlarını anlattı, yazdığım kodu kontrol etti.
 - Bütün ekran görüntülerini kendim aldım, sitenin telefonda çalıştığını kendi telefonumda test ettim.
 
 **Claude'un yaptıkları**
 
 - Proje planını ve tasarımı (renkler, yazı tipleri, sayfa düzeni) önerdi.
-- Kodu anlamak için çalışma PDF'i hazırladı, onunla çalıştım.
-- Fotoğraf sitesi önerdi, siteye uygun boyuta küçültüp kırptı.
-- Detay sayfasında yanlışlıkla `hayvanlar.html`'e yazdığım içeriği `hayvan.html`'e taşıdı ve iki küçük düzeltme yaptı: gereksiz bir `stopPropagation` satırını kaldırdı, 768px kırılma noktasını 640px yaptı. Kayan detay fotoğraflarının sebebini buldu, düzeltmeyi (`aspect-ratio: 1 / 1`) ben yaptım.
-- Sıralama için `hayvanlar.html`'deki "Sırala" kutusunun HTML'ini (78–86. satırlar) verdi. Filtrelerin geniş ekranda iki satıra geçmesini (`css/style.css` 649 ve 653. satırlar) ve sayfa açılırken `filtrele()` çağrılmasını (`js/hayvanlar.js` 31. satır) önerdi, bu değişiklikleri ben yaptım.
+- Projenin ilk aşamasındaki temel HTML, CSS ve JavaScript kodlarını ve sitedeki metinleri adım adım yazdı, her parçanın ne işe yaradığını açıkladı. Kodu anlamak için çalışma PDF'i hazırladı.
+- Fotoğraf sitesi önerdi, fotoğrafları siteye uygun boyuta küçültüp kırptı.
+- Sonradan benim yazdığım detay sayfasında yanlışlıkla `hayvanlar.html`'e yazdığım içeriği `hayvan.html`'e taşıdı ve iki küçük düzeltme yaptı (gereksiz `stopPropagation` satırını kaldırdı, 768px kırılma noktasını 640px yaptı). Kayan detay fotoğraflarının sebebini buldu.
+- Sıralama için `hayvanlar.html`'deki "Sırala" kutusunun HTML'ini (78–86. satırlar) verdi; filtrelerin geniş ekranda iki satıra geçmesini (`css/style.css` 649 ve 653. satırlar) ve sayfa açılırken `filtrele()` çağrılmasını (`js/hayvanlar.js` 31. satır) önerdi.
 - Ödev gereksinimlerinin kontrolünü yaptı, bu README'yi hazırlamama yardım etti.
